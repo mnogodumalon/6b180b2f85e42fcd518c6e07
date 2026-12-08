@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconListDetails, IconUserPlus } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,8 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/programmpunkte-erfassen', label: { de: 'Programmpunkte zu einer Veranstaltung erfassen', en: 'Add program items to an event' }, icon: IconListDetails, description: 'Das Team wählt eine Veranstaltung und legt mehrere Programmpunkte mit Uhrzeit, Titel und Ort in einem Zug an.' },
+  { path: '/intents/anmeldung-erfassen', label: { de: 'Anmeldung telefonisch erfassen', en: 'Register a guest by hand' }, icon: IconUserPlus, description: 'Das Team nimmt eine Anmeldung entgegen (z. B. am Telefon) und prüft vorher, ob noch genug Plätze frei sind.' },
   // </custom:intents>
 ];
 
@@ -52,7 +55,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
